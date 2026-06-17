@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Northstar",
+    "platform": "FalconEdge VTOL",
+    "type": "VTOL",
+    "status": "online",
+    "lastSeen": "2026-06-17T08:42:11Z",
+    "serialNumber": "SN-FE-0001"
+  },
+  {
+    "id": 2,
+    "name": "Vanguard",
+    "platform": "AeroScout X4",
+    "type": "Quadcopter",
+    "status": "online",
+    "lastSeen": "2026-06-17T08:43:02Z",
+    "serialNumber": "SN-AS-0002"
+  },
+  {
+    "id": 3,
+    "name": "Sentinel",
+    "platform": "SkyRanger M2",
+    "type": "Fixed-wing",
+    "status": "offline",
+    "lastSeen": "2026-06-17T06:11:30Z",
+    "serialNumber": "SN-SR-0003"
+  },
+  {
+    "id": 4,
+    "name": "Falcon",
+    "platform": "AeroScout X4",
+    "type": "Quadcopter",
+    "status": "online",
+    "lastSeen": "2026-06-17T08:42:48Z",
+    "serialNumber": "SN-AS-0004"
+  },
+  {
+    "id": 5,
+    "name": "Halcyon",
+    "platform": "FalconEdge VTOL",
+    "type": "VTOL",
+    "status": "archived",
+    "lastSeen": "2026-05-29T14:22:05Z",
+    "serialNumber": "SN-FE-0005"
+  },
+  {
+    "id": 6,
+    "name": "Aurora",
+    "platform": "SkyRanger M2",
+    "type": "Fixed-wing",
+    "status": "online",
+    "lastSeen": "2026-06-17T08:41:19Z",
+    "serialNumber": "SN-SR-0006"
+  },
+  {
+    "id": 7,
+    "name": "Tempest",
+    "platform": "AeroScout X4",
+    "type": "Quadcopter",
+    "status": "online",
+    "lastSeen": "2026-06-17T08:43:11Z",
+    "serialNumber": "SN-AS-0007"
+  },
+  {
+    "id": 8,
+    "name": "Beacon",
+    "platform": "FalconEdge VTOL",
+    "type": "VTOL",
+    "status": "offline",
+    "lastSeen": "2026-06-17T03:54:42Z",
+    "serialNumber": "SN-FE-0008"
+  },
+  {
+    "id": 9,
+    "name": "Voyager",
+    "platform": "SkyRanger M2",
+    "type": "Fixed-wing",
+    "status": "archived",
+    "lastSeen": "2026-04-18T11:07:30Z",
+    "serialNumber": "SN-SR-0009"
+  },
+  {
+    "id": 10,
+    "name": "Phantom",
+    "platform": "AeroScout X4",
+    "type": "Quadcopter",
+    "status": "online",
+    "lastSeen": "2026-06-17T08:43:25Z",
+    "serialNumber": "SN-AS-0010"
+  }
+]
